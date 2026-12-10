@@ -1,0 +1,8 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f09,5401,Car,A,B,2,E6,chinh,co,T,"BEV: điểm dồn một đầu, cắt mép dải bụi; ghi chú soát camera không thấy xe."
+1,L1,s01f09,5406,Car,A,B,2,E6,chinh,co,T,"BEV/Side: dải điểm mỏng, không có khối xe; ghi chú soát camera không thấy xe."
+1,L1,s01f09,5409,Car,A,B,2,E6,chinh,co,T,"Hộp Car chỉ có 4 điểm; ghi chú soát camera thấy người sau hàng rào, không phải ô tô. K2 kiểm khả năng thiếu Pedestrian."
+1,L1,s01f18,5430,Car,A,B,2,E6,chinh,co,T,"Side: 15 điểm dồn một đầu hộp, đáy lơ lửng; ghi chú soát camera không thấy xe."
+1,L1,s01f31,5475,Car,A,B,2,E6,chinh,co,T,"Chỉ 1 điểm trong hộp, BEV không có cụm xe; ghi chú soát camera là dải bụi."
+1,L1,s01f32,5516,Car,A,B,2,E6,chinh,co,T,BEV: hộp Car cắt qua dải điểm mỏng; ghi chú soát camera là bãi xe đạp.
+1,L1,s01f52,5568,Car,A,B,2,E6,chinh,co,T,BEV/Side: không có khối xe; ghi chú soát camera là người cạnh xe đạp đỗ trên vỉa hè.
