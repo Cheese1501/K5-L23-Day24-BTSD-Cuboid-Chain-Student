@@ -1,0 +1,29 @@
+ten_file,round,lot,luot,nguoi_phu_trach,nguoi_thuc_te,so_frame,so_cuboid,trang_thai,nguon_file,ghi_chu
+r0_L1.csv,r0,L1,r0,A (Chi),A (Chi),6,208,Da co,origin/a/guideline-owner (commit 1e2f7e1),Baseline pre-label export tu CVAT task 52
+r0_L2.csv,r0,L2,r0,B (Quyen),,0,0,Con thieu,,Chua export r0 tu CVAT (co pre_L2.csv 205 cuboid nhung khong tu doi ten)
+r0_L3.csv,r0,L3,r0,C (Manh),C (Manh),6,183,Da co,origin/manh/round1-L3 (commit 720dd05),Baseline pre-label L3 tu CVAT
+r0_L4.csv,r0,L4,r0,D (Bach),,0,0,Con thieu,,Chua export r0 tu CVAT (co pre_L4.csv 114 cuboid nhung khong tu doi ten)
+r1_L1_T.csv,r1,L1,T,A (Chi),A (Chi),6,95,Da co,origin/a/guideline-owner (commit 1e2f7e1),Hoan thanh luot T vong 1 L1
+r1_L1_K1.csv,r1,L1,K1,B (Quyen),B (Quyen),6,56,Da co,origin/quyen/prelabel (commit af26446),Da kem audit_L1_K1.csv va ban-giao/L1_K1.md
+r1_L1_K2.csv,r1,L1,K2,C (Manh),,0,0,Con thieu,,Da du dau vao r1_L1_K1.csv de Manh kiem K2
+r1_L2_T.csv,r1,L2,T,B (Quyen),B (Quyen),6,68,Da co,origin/quyen/prelabel (commit 6b4b67d),Hoan thanh luot T vong 1 L2
+r1_L2_K1.csv,r1,L2,K1,C (Manh),C (Manh),6,68,Da co,origin/manh/audit-lead (commit f093d45),Da co snapshot K1; can bo sung dong audit K1 vao audit_log_r1.csv
+r1_L2_K2.csv,r1,L2,K2,D (Bach),,0,0,Con thieu,,Da co dau vao r1_L2_K1.csv de Bach kiem K2
+r1_L3_T.csv,r1,L3,T,C (Manh),C (Manh),6,75,Da co,origin/manh/round1-L3 (commit cc63fd6),Hoan thanh luot T vong 1 L3
+r1_L3_K1.csv,r1,L3,K1,D (Bach),B (Quyen) [ho tro lam thay D],6,67,Da co,local/B_Quyen/round_1/L3_K1_ho_tro_D/Day24-L3-Quyen-da-chinh.zip,Quyen ho tro chinh CVAT thay Bach; chua co audit K1 va khong gia mao audit
+r1_L3_K2.csv,r1,L3,K2,A (Chi),,0,0,Con thieu,,Da co dau vao r1_L3_K1.csv de Chi kiem K2
+r1_L4_T.csv,r1,L4,T,D (Bach),,0,0,Con thieu,,Chua co file r1_L4_T.csv; can xac minh voi r1_L4_K1.csv tren nhanh origin/bach
+r1_L4_K1.csv,r1,L4,K1,A (Chi),D (Bach) [commit tren origin/bach - can xac minh],6,88,Da co (can xac minh),origin/bach (commit 8326ae6),Bach commit ten r1_L4_K1.csv; giu nguyen ten cho Chi va Bach xac minh la T hay K1
+r1_L4_K2.csv,r1,L4,K2,B (Quyen),,0,0,Con thieu,,Cho xac minh nguon goc r1_L4_K1.csv truoc khi kiem K2
+r2_L1_T.csv,r2,L1,T,A (Chi),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L1_K1.csv,r2,L1,K1,C (Manh),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L1_K2.csv,r2,L1,K2,B (Quyen),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L2_T.csv,r2,L2,T,B (Quyen),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L2_K1.csv,r2,L2,K1,D (Bach),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L2_K2.csv,r2,L2,K2,C (Manh),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L3_T.csv,r2,L3,T,C (Manh),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L3_K1.csv,r2,L3,K1,A (Chi),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L3_K2.csv,r2,L3,K2,D (Bach),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L4_T.csv,r2,L4,T,D (Bach),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L4_K1.csv,r2,L4,K1,B (Quyen),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L4_K2.csv,r2,L4,K2,A (Chi),,0,0,Con thieu,,Chua bat dau vong 2
