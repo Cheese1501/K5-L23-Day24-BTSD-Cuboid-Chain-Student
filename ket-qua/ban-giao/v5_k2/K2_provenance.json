@@ -1,0 +1,38 @@
+{
+  "L1": {
+    "file": "ket-qua/snapshots/r1_L1_K2.csv",
+    "sha256": "091d4f6d2fe6dc831be75ffecded6f0fd777b5cabb59edf869da3ac91367960f",
+    "nguon": "Auto Correction V5 run_72aimfx5 (archive ngoai repo), copy nguyen byte",
+    "dau_vao": "ket-qua/snapshots/r1_L1_K1.csv",
+    "K2_phan_cong": "C",
+    "nguoi_thuc_te": "Tool V5, do B (Quyen) chay; chua co kiem tay cua nguoi K2 phan cong",
+    "trang_thai": "CAN XAC NHAN (nguoi K2 phan cong + Coach cho phep dung tool) truoc khi nop chinh thuc"
+  },
+  "L2": {
+    "file": "ket-qua/snapshots/r1_L2_K2.csv",
+    "sha256": "9f2c211efd3706998a44634d422c3856d8588dfaffccab5ac7a52cb0a7447c91",
+    "nguon": "Auto Correction V5 run_72aimfx5 (archive ngoai repo), copy nguyen byte",
+    "dau_vao": "ket-qua/snapshots/r1_L2_K1.csv",
+    "K2_phan_cong": "D",
+    "nguoi_thuc_te": "Tool V5, do B (Quyen) chay; chua co kiem tay cua nguoi K2 phan cong",
+    "trang_thai": "CAN XAC NHAN (nguoi K2 phan cong + Coach cho phep dung tool) truoc khi nop chinh thuc"
+  },
+  "L3": {
+    "file": "ket-qua/snapshots/r1_L3_K2.csv",
+    "sha256": "ac3dfed6d955a2f34dcf14547a9bb438e0d350ac42c43359819ab70c21f179d7",
+    "nguon": "Auto Correction V5 run_72aimfx5 (archive ngoai repo), copy nguyen byte",
+    "dau_vao": "ket-qua/snapshots/r1_L3_K1.csv",
+    "K2_phan_cong": "A",
+    "nguoi_thuc_te": "Tool V5, do B (Quyen) chay; chua co kiem tay cua nguoi K2 phan cong",
+    "trang_thai": "CAN XAC NHAN (nguoi K2 phan cong + Coach cho phep dung tool) truoc khi nop chinh thuc"
+  },
+  "L4": {
+    "file": "ket-qua/snapshots/r1_L4_K2.csv",
+    "sha256": "570274da9c981368a3c59826c3145858529a63d21bcdbe6f88d1b0dd81365663",
+    "nguon": "Auto Correction V5 run_d9xl_qfu tren r1_L4_K1.csv moi (tai thuc hien L4 offline)",
+    "dau_vao": "ket-qua/snapshots/r1_L4_K1.csv (98 cuboid, tai thuc hien offline)",
+    "K2_phan_cong": "B",
+    "nguoi_thuc_te": "Tool V5, do B (Quyen) chay; can xac nhan truoc khi nop chinh thuc",
+    "trang_thai": "TAI THUC HIEN OFFLINE + V5 - CAN XAC NHAN truoc khi nop chinh thuc"
+  }
+}

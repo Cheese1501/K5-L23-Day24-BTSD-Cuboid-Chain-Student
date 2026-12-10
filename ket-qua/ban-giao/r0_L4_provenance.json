@@ -1,0 +1,11 @@
+{
+  "file": "ket-qua/snapshots/r0_L4.csv",
+  "sha256": "fc0e324f0a9d83952ff95480b01b6e2f9234ea27f92ab92f00865b7a4366b6dc",
+  "loai": "RECONSTRUCTED BASELINE (offline)",
+  "nguon": "ket-qua/prelabel/pre_L4.csv @ commit ef78cae (sha256 4b9f66087ba028a4422a7f0c96661e5247aa910a931f8e290b298b3d3e12ea9f)",
+  "phuong_phap": "Hinh hoc giu nguyen 100% tu pre_L4.csv; yaw chuan hoa mod 2pi nhu export_snapshot.py; ID giu p1..p114",
+  "bang_chung_hop_le": "Tren L1, L2, L3: r0 export tu CVAT trung hinh hoc 208/208, 205/205, 183/183 voi pre_L*.csv (chi khac ID)",
+  "khac_ban_goc": "Khong co ID CVAT (task L4 tren may Bach khong truy cap duoc)",
+  "phu_trach": "D (Bach)",
+  "nguoi_thuc_hien_tai_tao": "B (Quyen), offline, 2026-12-10"
+}

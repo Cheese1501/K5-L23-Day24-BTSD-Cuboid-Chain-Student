@@ -1,0 +1,17 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f09,5401,Car,A,B,2,E6,chinh,co,T,"BEV: điểm dồn một đầu, cắt mép dải bụi; ghi chú soát camera không thấy xe."
+1,L1,s01f09,5406,Car,A,B,2,E6,chinh,co,T,"BEV/Side: dải điểm mỏng, không có khối xe; ghi chú soát camera không thấy xe."
+1,L1,s01f09,5409,Car,A,B,2,E6,chinh,co,T,"Hộp Car chỉ có 4 điểm; ghi chú soát camera thấy người sau hàng rào, không phải ô tô. K2 kiểm khả năng thiếu Pedestrian."
+1,L1,s01f18,5430,Car,A,B,2,E6,chinh,co,T,"Side: 15 điểm dồn một đầu hộp, đáy lơ lửng; ghi chú soát camera không thấy xe."
+1,L1,s01f31,5475,Car,A,B,2,E6,chinh,co,T,"Chỉ 1 điểm trong hộp, BEV không có cụm xe; ghi chú soát camera là dải bụi."
+1,L1,s01f32,5516,Car,A,B,2,E6,chinh,co,T,BEV: hộp Car cắt qua dải điểm mỏng; ghi chú soát camera là bãi xe đạp.
+1,L1,s01f52,5568,Car,A,B,2,E6,chinh,co,T,BEV/Side: không có khối xe; ghi chú soát camera là người cạnh xe đạp đỗ trên vỉa hè.
+1,L4,s04f02,p16,Car,D,B,2,E6,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Xoa hop ma clutter: rule_clutter=True, n_pts=35<40, dist=41.06m"
+1,L4,s04f10,p16,Car,D,B,2,E6,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Xoa hop ma clutter: rule_clutter=True, n_pts=23<40, dist=36.97m"
+1,L4,s04f10,p19,Car,D,B,2,E6,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Xoa hop ma clutter: rule_clutter=True, n_pts=36<40, dist=32.56m"
+1,L4,s04f30,p11,Car,D,B,2,E2,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Ha/nang day theo mat dat LiDAR: bot=-1.606m -> gz=-2.045m (dz=-0.439m, n_pts=34)"
+1,L4,s04f37,p16,Car,D,B,2,E6,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Xoa hop ma clutter: rule_clutter=True, n_pts=15<40, dist=37.16m"
+1,L4,s04f37,p17,Car,D,B,2,E6,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Xoa hop ma clutter: rule_clutter=True, n_pts=6<40, dist=23.80m"
+1,L4,s04f48,p10,Car,D,B,2,E1,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Chinh yaw theo PCA LiDAR: 277.4deg -> 314.2deg (delta=36.9deg, n_obj=21)"
+1,L4,s04f48,p15,Car,D,B,2,E2,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Ha/nang day theo mat dat LiDAR: bot=-0.191m -> gz=0.308m (dz=+0.498m, n_pts=42)"
+1,L4,s04f48,p16,Car,D,B,2,E6,chinh,co,T,"[TAI THUC HIEN L4 OFFLINE - B (Quyen) chay thay A (Chi)] Xoa hop ma clutter: rule_clutter=True, n_pts=21<40, dist=45.32m"

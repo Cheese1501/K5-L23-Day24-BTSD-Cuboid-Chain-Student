@@ -1,0 +1,44 @@
+{
+  "loai": "TAI THUC HIEN L4 OFFLINE MOI (KHONG gia lap ban T lich su)",
+  "ngay_thuc_hien": "2026-12-10",
+  "phan_cong_chinh_thuc": {
+    "T": "D (Bach)",
+    "K1": "A (Chi)",
+    "K2": "B (Quyen)"
+  },
+  "ban_cu_da_luu_tru": {
+    "thu_muc": "local/D_Bach/round_1/L4_legacy_88_cuboids/",
+    "r1_L4_K1_legacy_88_sha256": "2e136ff34d93b70392c346f1621778d78a6d4ee4af158131bfbb38e882011f61",
+    "r1_L4_K2_legacy_v5_sha256": "26897cd50544ba8ee2f1ad253a790699dec8cf517fc54e5f6c11ad4d346b0345"
+  },
+  "chuoi_moi": {
+    "r0": {
+      "file": "ket-qua/snapshots/r0_L4.csv",
+      "rows": 114,
+      "flags": 86,
+      "sha256": "fc0e324f0a9d83952ff95480b01b6e2f9234ea27f92ab92f00865b7a4366b6dc",
+      "phuong_phap": "Reconstructed baseline tu pre_L4.csv (ef78cae), ID p1..p114"
+    },
+    "T": {
+      "file": "ket-qua/snapshots/r1_L4_T.csv",
+      "rows": 104,
+      "flags": 67,
+      "sha256": "6cda03aa40abcf889abf78b8ac5faa87c38cbd087d9a172e7908546073c62638",
+      "phuong_phap": "Offline LiDAR QC (B Quyen ho tro tai thuc hien thay D Bach): xoa 7 ego + 3 R_PTS, can mat dat 13 E2 ro rang"
+    },
+    "K1": {
+      "file": "ket-qua/snapshots/r1_L4_K1.csv",
+      "rows": 98,
+      "flags": 60,
+      "sha256": "b46afd09315824f4c14d510b43dfb5dd8051c55b5c7d05e2ee7315e64a77997e",
+      "phuong_phap": "Offline LiDAR K1 (B Quyen ho tro tai thuc hien thay A Chi): xoa 6 clutter <40 pts (E6), can 2 E2, chinh 1 E1 PCA -> 9 dong audit"
+    },
+    "K2": {
+      "file": "ket-qua/snapshots/r1_L4_K2.csv",
+      "rows": 98,
+      "flags": 55,
+      "sha256": "570274da9c981368a3c59826c3145858529a63d21bcdbe6f88d1b0dd81365663",
+      "phuong_phap": "Auto Correction V5 run_d9xl_qfu tren r1_L4_K1.csv moi (B Quyen chay tool): sua 15 box, giam 60->55 co (E1 1->0, E2 1->0, E7 58->55), 0 co moi"
+    }
+  }
+}

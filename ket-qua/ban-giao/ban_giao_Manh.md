@@ -12,8 +12,8 @@ Cập nhật: 2026-12-10. Toàn bộ mã nguồn và kết quả nghiên cứu A
 
 Chi tiết dạng CSV: [kiem_ke_28_snapshot.csv](kiem_ke_28_snapshot.csv).
 
-- **Đã có:** **9 / 28** snapshot thực tế từ CVAT (gồm `r0_L1`, `r0_L3`, `r1_L1_T`, `r1_L1_K1`, `r1_L2_T`, `r1_L2_K1`, `r1_L3_T`, `r1_L3_K1`, `r1_L4_K1`).
-- **Còn thiếu:** **19 / 28** snapshot (2 `r0`, 1 `r1_T`, 4 `r1_K2`, 12 `r2`).
+- **Đã có:** **10 / 28** snapshot thực tế từ CVAT (gồm `r0_L1`, `r0_L2`, `r0_L3`, `r1_L1_T`, `r1_L1_K1`, `r1_L2_T`, `r1_L2_K1`, `r1_L3_T`, `r1_L3_K1`, `r1_L4_K1`).
+- **Còn thiếu:** **18 / 28** snapshot (1 `r0`: `r0_L4`, 1 `r1_T`: `r1_L4_T`, 4 `r1_K2`: `r1_L1..L4_K2`, 12 `r2`).
 
 ### Ghi chú minh bạch nguồn gốc & người hỗ trợ làm thay
 
@@ -53,3 +53,22 @@ Chi tiết dạng CSV: [kiem_ke_28_snapshot.csv](kiem_ke_28_snapshot.csv).
    - Xuất `r0_L2.csv` từ CVAT (nhiệm vụ L2 baseline).
    - Thực hiện **L4 K2** ngay sau khi Bách & Chi chốt `r1_L4_K1.csv` → xuất `ket-qua/snapshots/r1_L4_K2.csv`.
    - Phối hợp chạy lại `checks.py`, `script_eval.py`, `audit_report.py` và `labkit` khi `audit_log_r1.csv` hoàn chỉnh.
+
+## Cập nhật 2026-12-10 · K2 từ tool V5
+
+> [!WARNING] 4 file `r1_L*_K2.csv` là **kết quả tool Auto Correction V5** (run `run_72aimfx5`, copy nguyên byte), do **B (Quyền) chạy tool**, **chưa được người K2 phân công kiểm tay**. Cần người K2 phân công + Coach xác nhận cho phép dùng tool trước khi nộp chính thức. Nguồn/SHA-256: `ket-qua/ban-giao/v5_k2/K2_provenance.json`.
+
+- `r0_L4.csv`, `r1_L4_T.csv`: vẫn **BLOCKED** — đã quét toàn bộ GitHub (mọi nhánh + dangling objects), `~/Downloads`, `~/Desktop`, `~/Documents`, `~/cvat`, `local/`: không có export CVAT nào của L4 ngoài `r1_L4_K1.csv`. `pre_L4.csv` chỉ có ID `p1..p114` (chưa import CVAT) nên không dùng làm r0 được. **Bách** cần export r0 và bản T từ task CVAT L4.
+
+## Cập nhật 17:25 · L4
+- Phân tích nguồn gốc và kế hoạch khôi phục L4: `ket-qua/ban-giao/L4_provenance_va_khoi_phuc.md`. `r0_L4`, `r1_L4_T` vẫn BLOCKED; `r1_L4_K1` chưa xác định T hay K1.
+
+## Cập nhật offline 17:30
+- **r0_L4.csv — ĐÃ TÁI TẠO OFFLINE (reconstructed baseline):** 114 cuboid lấy nguyên hình học từ `pre_L4.csv` (commit `ef78cae`), ID giữ `p1..p114`, không có ID CVAT. Cơ sở: trên L1/L2/L3, r0 export từ CVAT trùng hình học 100% với `pre_L*.csv` (208/208, 205/205, 183/183), chỉ khác ID. QC: 86 cờ (E7 59, E2 23, E6 3, E1 1). Provenance: `r0_L4_provenance.json`, mapping: `r0_L4_id_mapping.csv`.
+- **r1_L4_K1.csv (88):** dữ liệu LiDAR/hình học chỉ đo được *chất lượng* box, không cho biết box do lượt nào sửa. `r0_L4 → 88 box` là một bước sửa duy nhất (kept 68, edited 15, deleted 31, added 5) → **vẫn chưa xác định T hay K1**.
+- **r1_L4_T.csv — KHÔNG tái tạo:** nếu sinh T bằng tool rồi đặt trước bản 88 box (đã làm từ trước, không phát sinh từ T đó) thì chuỗi r0→T→K1 là giả. V5 hiện có giữ nguyên vì đầu vào K1 không đổi.
+
+## Cập nhật chốt 16/16 · Tái thực hiện L4 offline
+- Đã hoàn tất chuỗi L4 mới offline (`r0 114 → T 104 → K1 98 → K2 98 V5 run_d9xl_qfu`), lưu bản cũ 88 box tại `local/D_Bach/round_1/L4_legacy_88_cuboids/`.
+- Đã cập nhật `ket-qua/audit_log_r1.csv` (16 dòng), `L4_reexec_provenance.json`, `K2_provenance.json`, `kiem_ke_28_snapshot.csv`.
+- `python -m labkit --checkpoint round-1`: **PASS (16/16)**. L1, L2, L3 giữ nguyên hoàn toàn.

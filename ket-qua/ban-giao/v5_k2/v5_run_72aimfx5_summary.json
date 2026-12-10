@@ -1,0 +1,275 @@
+{
+  "version": "V5",
+  "rows": 279,
+  "in_scope": 278,
+  "outside_scope": 1,
+  "frames": 24,
+  "max_passes_configured": 10,
+  "passes_executed": 2,
+  "iterations_per_frame": {
+    "s01f09": 2,
+    "s01f18": 2,
+    "s01f31": 1,
+    "s01f32": 2,
+    "s01f49": 1,
+    "s01f52": 2,
+    "s02f09": 2,
+    "s02f18": 2,
+    "s02f31": 1,
+    "s02f32": 1,
+    "s02f49": 2,
+    "s02f52": 2,
+    "s03f10": 2,
+    "s03f11": 2,
+    "s03f16": 2,
+    "s03f43": 2,
+    "s03f50": 2,
+    "s03f51": 2,
+    "s04f02": 2,
+    "s04f10": 2,
+    "s04f27": 1,
+    "s04f30": 2,
+    "s04f37": 2,
+    "s04f48": 2
+  },
+  "elapsed_total_sec": 87.43,
+  "input_sha256": {
+    "L1": "e44d6b76eb51612aaa3c784656acc148852ab39358fbdd96d6bb8b0c5cc6e0d4",
+    "L2": "77b5d1e58be0fbef28d00c7259d09df1e5eba0d61617a6dcfb7bfffc2198dd5e",
+    "L3": "de65611a41c24f9f9a701ba4f71a3573c46818452fefc9411c32db3be2f64012",
+    "L4": "2e136ff34d93b70392c346f1621778d78a6d4ee4af158131bfbb38e882011f61"
+  },
+  "qc_sha256": {
+    "v1_before": "71c7544c0e23e40dea26b3ed7d9fc5fb64e325534b2f1058cfbd31b1338c1f18",
+    "v1_after": "71c7544c0e23e40dea26b3ed7d9fc5fb64e325534b2f1058cfbd31b1338c1f18",
+    "v1_verified": true,
+    "v4_before": "12ad022d985bd591481123a041e7093585a6943adb042c22046be9af2b96945b",
+    "v4_after": "12ad022d985bd591481123a041e7093585a6943adb042c22046be9af2b96945b",
+    "v4_verified": true
+  },
+  "flag_totals": {
+    "v1_before": 180,
+    "v1_after": 159,
+    "v4_before": 74,
+    "v4_after": 43
+  },
+  "flags_by_code": {
+    "v1_before": {
+      "E7": 143,
+      "E1": 5,
+      "E2": 25,
+      "E3": 5,
+      "E6": 2
+    },
+    "v1_after": {
+      "E7": 141,
+      "E2": 12,
+      "E1": 3,
+      "E3": 1,
+      "E6": 2
+    },
+    "v4_before": {
+      "E1": 5,
+      "E2": 25,
+      "E7": 37,
+      "E3": 5,
+      "E6": 2
+    },
+    "v4_after": {
+      "E2": 12,
+      "E7": 25,
+      "E1": 3,
+      "E3": 1,
+      "E6": 2
+    }
+  },
+  "lots": {
+    "L1": {
+      "rows": 56,
+      "in_scope": 56,
+      "v1_before": 33,
+      "v1_after": 28,
+      "v1_delta": -5,
+      "v4_before": 15,
+      "v4_after": 8,
+      "v4_delta": -7,
+      "corrected_boxes": 7,
+      "output": "/Users/jarvisvrs1/Desktop/K5-L23-Day24-BTSD-Cuboid-Chain-Student/local/qc_auto_fix_v5/run_72aimfx5/L1/corrected.csv"
+    },
+    "L2": {
+      "rows": 68,
+      "in_scope": 67,
+      "v1_before": 42,
+      "v1_after": 38,
+      "v1_delta": -4,
+      "v4_before": 17,
+      "v4_after": 10,
+      "v4_delta": -7,
+      "corrected_boxes": 8,
+      "output": "/Users/jarvisvrs1/Desktop/K5-L23-Day24-BTSD-Cuboid-Chain-Student/local/qc_auto_fix_v5/run_72aimfx5/L2/corrected.csv"
+    },
+    "L3": {
+      "rows": 67,
+      "in_scope": 67,
+      "v1_before": 44,
+      "v1_after": 37,
+      "v1_delta": -7,
+      "v4_before": 25,
+      "v4_after": 16,
+      "v4_delta": -9,
+      "corrected_boxes": 10,
+      "output": "/Users/jarvisvrs1/Desktop/K5-L23-Day24-BTSD-Cuboid-Chain-Student/local/qc_auto_fix_v5/run_72aimfx5/L3/corrected.csv"
+    },
+    "L4": {
+      "rows": 88,
+      "in_scope": 88,
+      "v1_before": 61,
+      "v1_after": 56,
+      "v1_delta": -5,
+      "v4_before": 17,
+      "v4_after": 9,
+      "v4_delta": -8,
+      "corrected_boxes": 9,
+      "output": "/Users/jarvisvrs1/Desktop/K5-L23-Day24-BTSD-Cuboid-Chain-Student/local/qc_auto_fix_v5/run_72aimfx5/L4/corrected.csv"
+    }
+  },
+  "corrected_boxes": 34,
+  "rollbacks_logged": 130,
+  "new_flags_introduced": 0,
+  "max_displacement": {
+    "center_3d_m": 0.7244,
+    "xy_2d_m": 0.258,
+    "yaw_deg": 9.32775
+  },
+  "geometry": {
+    "containment": {
+      "n": 273,
+      "before": 0.962354,
+      "after": 0.966298
+    },
+    "val_containment": {
+      "n": 273,
+      "before": 0.962117,
+      "after": 0.964672
+    },
+    "surface_residual_m": {
+      "n": 202,
+      "before": 0.15051,
+      "after": 0.140587
+    },
+    "ground_error_m": {
+      "n": 258,
+      "before": 0.117088,
+      "after": 0.093357
+    },
+    "dimension_excess_m": {
+      "n": 278,
+      "before": 0.001672,
+      "after": 0.000665
+    },
+    "max_neighbor_iou": {
+      "n": 278,
+      "before": 0.0,
+      "after": 0.0
+    }
+  },
+  "corroborated": {
+    "corroborated_input": {
+      "E2": 11,
+      "E3": 5,
+      "E7": 7
+    },
+    "cleared_corroborated": {
+      "E3": 4,
+      "E7": 4,
+      "E2": 5
+    }
+  },
+  "e6_suspicious_summary": {
+    "total_suspicious": 19,
+    "v1_e6_flagged": 2,
+    "chi_ego": 0,
+    "chi_clutter": 15,
+    "empty_underground_road_boxes": 5,
+    "r0_camera_audit_eval": {
+      "audit_file": "/Users/jarvisvrs1/Desktop/K5-L23-Day24-BTSD-Cuboid-Chain-Student/local/day24-gom-4-nguoi/Chi/a__guideline-owner/ket-qua/bang-chung/A_L1_soat_camera.csv",
+      "evaluated": 115,
+      "tp": 99,
+      "fp": 3,
+      "fn": 13,
+      "precision": 0.9705882352941176,
+      "recall": 0.8839285714285714
+    }
+  },
+  "unresolved_root_causes": {
+    "v1": {
+      "single_or_L_face_self_occlusion_v1_median_bias_surface_aligned": 124,
+      "sloped_road_or_curb_sidewalk_split_v1_4m_p05_downhill_bias": 6,
+      "grazing_or_partial_returns_no_planar_exterior_face_v1_median_bias": 16,
+      "underground_box_contains_only_road_points_raising_triggers_E6_empty": 4,
+      "ambiguous_orientation_camera_required (no_supported_geometric_seed)": 1,
+      "bumper_only_observation_v1_2d_pca_measures_width_not_heading": 2,
+      "sparse_or_extended_cluster_cannot_shrink_without_point_loss (flag_not_cleared_within_guideline)": 1,
+      "sparse_object_lt5_pts_report_only": 2,
+      "surface_offset_constrained_by_containment_or_limit (flag_not_cleared_within_guideline)": 1,
+      "insufficient_local_ground_or_containment_constraint (no_dominant_object_cluster)": 2
+    },
+    "v4": {
+      "sloped_road_or_curb_sidewalk_split_v1_4m_p05_downhill_bias": 6,
+      "underground_box_contains_only_road_points_raising_triggers_E6_empty": 4,
+      "grazing_or_partial_returns_no_planar_exterior_face_v1_median_bias": 12,
+      "ambiguous_orientation_camera_required (no_supported_geometric_seed)": 1,
+      "single_or_L_face_self_occlusion_v1_median_bias_surface_aligned": 12,
+      "bumper_only_observation_v1_2d_pca_measures_width_not_heading": 2,
+      "sparse_or_extended_cluster_cannot_shrink_without_point_loss (flag_not_cleared_within_guideline)": 1,
+      "sparse_object_lt5_pts_report_only": 2,
+      "surface_offset_constrained_by_containment_or_limit (flag_not_cleared_within_guideline)": 1,
+      "insufficient_local_ground_or_containment_constraint (no_dominant_object_cluster)": 2
+    }
+  },
+  "optimization_history": [
+    {
+      "pass_num": 1,
+      "v1_flags_before": 180,
+      "v1_flags_after": 159,
+      "v4_flags_before": 74,
+      "v4_flags_after": 43,
+      "boxes_updated_in_pass": 34,
+      "cumulative_updates": 34,
+      "candidates_evaluated": 877,
+      "candidates_rejected": 667,
+      "new_flag_rollbacks": 18,
+      "geometry_rollbacks": 325,
+      "new_flags_introduced": 0,
+      "elapsed_sec": 45.2832
+    },
+    {
+      "pass_num": 2,
+      "v1_flags_before": 159,
+      "v1_flags_after": 159,
+      "v4_flags_before": 43,
+      "v4_flags_after": 43,
+      "boxes_updated_in_pass": 0,
+      "cumulative_updates": 34,
+      "candidates_evaluated": 458,
+      "candidates_rejected": 458,
+      "new_flag_rollbacks": 4,
+      "geometry_rollbacks": 218,
+      "new_flags_introduced": 0,
+      "elapsed_sec": 29.8333
+    }
+  ],
+  "weight_sensitivity": [],
+  "target_assessment": {
+    "v1_baseline": 180,
+    "v1_target_50pct": 90,
+    "v1_achieved": 159,
+    "v1_delta": -21,
+    "v1_improvement_pct": 11.67,
+    "v4_baseline": 74,
+    "v4_achieved": 43,
+    "v4_delta": -31,
+    "v4_improvement_pct": 41.89,
+    "reached_90_on_v1": false
+  }
+}

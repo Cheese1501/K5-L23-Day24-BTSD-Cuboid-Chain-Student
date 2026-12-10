@@ -1,0 +1,182 @@
+{
+  "version": "V5",
+  "rows": 98,
+  "in_scope": 98,
+  "outside_scope": 0,
+  "frames": 6,
+  "max_passes_configured": 10,
+  "passes_executed": 2,
+  "iterations_per_frame": {
+    "s04f02": 2,
+    "s04f10": 2,
+    "s04f27": 2,
+    "s04f30": 2,
+    "s04f37": 2,
+    "s04f48": 1
+  },
+  "elapsed_total_sec": 67.436,
+  "input_sha256": {
+    "L4": "b46afd09315824f4c14d510b43dfb5dd8051c55b5c7d05e2ee7315e64a77997e"
+  },
+  "qc_sha256": {
+    "v1_before": "71c7544c0e23e40dea26b3ed7d9fc5fb64e325534b2f1058cfbd31b1338c1f18",
+    "v1_after": "71c7544c0e23e40dea26b3ed7d9fc5fb64e325534b2f1058cfbd31b1338c1f18",
+    "v1_verified": true,
+    "v4_before": "12ad022d985bd591481123a041e7093585a6943adb042c22046be9af2b96945b",
+    "v4_after": "12ad022d985bd591481123a041e7093585a6943adb042c22046be9af2b96945b",
+    "v4_verified": true
+  },
+  "flag_totals": {
+    "v1_before": 60,
+    "v1_after": 55,
+    "v4_before": 20,
+    "v4_after": 9
+  },
+  "flags_by_code": {
+    "v1_before": {
+      "E1": 1,
+      "E7": 58,
+      "E2": 1
+    },
+    "v1_after": {
+      "E7": 55
+    },
+    "v4_before": {
+      "E1": 1,
+      "E7": 18,
+      "E2": 1
+    },
+    "v4_after": {
+      "E7": 9
+    }
+  },
+  "lots": {
+    "L4": {
+      "rows": 98,
+      "in_scope": 98,
+      "v1_before": 60,
+      "v1_after": 55,
+      "v1_delta": -5,
+      "v4_before": 20,
+      "v4_after": 9,
+      "v4_delta": -11,
+      "corrected_boxes": 11,
+      "output": "/Users/jarvisvrs1/Desktop/K5-L23-Day24-BTSD-Cuboid-Chain-Student/local/B_Quyen/round_1/L4_K2/v5_reexec/run_d9xl_qfu/L4/corrected.csv"
+    }
+  },
+  "corrected_boxes": 11,
+  "rollbacks_logged": 89,
+  "new_flags_introduced": 0,
+  "max_displacement": {
+    "center_3d_m": 0.6381,
+    "xy_2d_m": 0.48304,
+    "yaw_deg": 8.0
+  },
+  "geometry": {
+    "containment": {
+      "n": 98,
+      "before": 0.889397,
+      "after": 0.907578
+    },
+    "val_containment": {
+      "n": 98,
+      "before": 0.890257,
+      "after": 0.907728
+    },
+    "surface_residual_m": {
+      "n": 79,
+      "before": 0.145472,
+      "after": 0.131892
+    },
+    "ground_error_m": {
+      "n": 94,
+      "before": 0.149692,
+      "after": 0.132459
+    },
+    "dimension_excess_m": {
+      "n": 98,
+      "before": 0.0,
+      "after": 0.0
+    },
+    "max_neighbor_iou": {
+      "n": 98,
+      "before": 5.1e-05,
+      "after": 5.1e-05
+    }
+  },
+  "corroborated": {
+    "corroborated_input": {
+      "E7": 3,
+      "E2": 1
+    },
+    "cleared_corroborated": {
+      "E7": 2,
+      "E2": 1
+    }
+  },
+  "e6_suspicious_summary": {
+    "total_suspicious": 13,
+    "v1_e6_flagged": 0,
+    "chi_ego": 0,
+    "chi_clutter": 13,
+    "empty_underground_road_boxes": 0,
+    "r0_camera_audit_eval": null
+  },
+  "unresolved_root_causes": {
+    "v1": {
+      "single_or_L_face_self_occlusion_v1_median_bias_surface_aligned": 51,
+      "grazing_or_partial_returns_no_planar_exterior_face_v1_median_bias": 3,
+      "sparse_distant_object_insufficient_surface_points": 1
+    },
+    "v4": {
+      "grazing_or_partial_returns_no_planar_exterior_face_v1_median_bias": 3,
+      "single_or_L_face_self_occlusion_v1_median_bias_surface_aligned": 5,
+      "sparse_distant_object_insufficient_surface_points": 1
+    }
+  },
+  "optimization_history": [
+    {
+      "pass_num": 1,
+      "v1_flags_before": 60,
+      "v1_flags_after": 55,
+      "v4_flags_before": 20,
+      "v4_flags_after": 9,
+      "boxes_updated_in_pass": 11,
+      "cumulative_updates": 11,
+      "candidates_evaluated": 466,
+      "candidates_rejected": 382,
+      "new_flag_rollbacks": 15,
+      "geometry_rollbacks": 166,
+      "new_flags_introduced": 0,
+      "elapsed_sec": 33.666
+    },
+    {
+      "pass_num": 2,
+      "v1_flags_before": 55,
+      "v1_flags_after": 55,
+      "v4_flags_before": 9,
+      "v4_flags_after": 9,
+      "boxes_updated_in_pass": 0,
+      "cumulative_updates": 11,
+      "candidates_evaluated": 327,
+      "candidates_rejected": 327,
+      "new_flag_rollbacks": 15,
+      "geometry_rollbacks": 128,
+      "new_flags_introduced": 0,
+      "elapsed_sec": 27.9444
+    }
+  ],
+  "weight_sensitivity": [],
+  "target_assessment": {
+    "v1_baseline": 60,
+    "v1_target_50pct": 90,
+    "v1_achieved": 55,
+    "v1_delta": -5,
+    "v1_improvement_pct": 8.33,
+    "v4_baseline": 20,
+    "v4_achieved": 9,
+    "v4_delta": -11,
+    "v4_improvement_pct": 55.0,
+    "reached_90_on_v1": true
+  }
+}
