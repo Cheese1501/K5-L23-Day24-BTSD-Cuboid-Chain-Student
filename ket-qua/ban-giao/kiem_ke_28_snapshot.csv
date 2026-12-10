@@ -15,15 +15,15 @@ r1_L3_K2.csv,r1,L3,K2,A (Chi),Tool Auto Correction V5 (do B Quyen chay) - chua k
 r1_L4_T.csv,r1,L4,T,D (Bach),B (Quyen) tai thuc hien offline [phu trach D Bach],6,104,Da co (TAI THUC HIEN OFFLINE),r0_L4.csv + LiDAR local/Data-VF/sequence_04,"Tai thuc hien L4 moi offline (KHONG gia lap lich su): xoa 7 ego + 3 R_PTS, can mat dat 13 E2. Ban cu 88 box luu tai local/D_Bach/round_1/L4_legacy_88_cuboids/"
 r1_L4_K1.csv,r1,L4,K1,A (Chi),B (Quyen) tai thuc hien offline [phu trach A Chi],6,98,Da co (TAI THUC HIEN OFFLINE),r1_L4_T.csv + LiDAR local/Data-VF/sequence_04,"Tai thuc hien K1 moi offline: xoa 6 clutter <40 pts (E6), can 2 E2, chinh 1 E1 PCA (9 dong audit). Ban cu 88 box da luu tru rieng"
 r1_L4_K2.csv,r1,L4,K2,B (Quyen),Tool Auto Correction V5 run_d9xl_qfu (B Quyen chay),6,98,Da co (V5 tren K1 moi - CAN XAC NHAN),local/B_Quyen/round_1/L4_K2/v5_reexec/run_d9xl_qfu,"Chay V5 tren r1_L4_K1.csv moi (98 cuboid): 60->55 co, 0 co moi; can xac nhan truoc khi nop chinh thuc"
-r2_L1_T.csv,r2,L1,T,A (Chi),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L1_K1.csv,r2,L1,K1,C (Manh),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L1_K2.csv,r2,L1,K2,B (Quyen),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L2_T.csv,r2,L2,T,B (Quyen),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L2_K1.csv,r2,L2,K1,D (Bach),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L2_K2.csv,r2,L2,K2,C (Manh),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L3_T.csv,r2,L3,T,C (Manh),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L3_K1.csv,r2,L3,K1,A (Chi),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L3_K2.csv,r2,L3,K2,D (Bach),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L4_T.csv,r2,L4,T,D (Bach),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L4_K1.csv,r2,L4,K1,B (Quyen),,0,0,Con thieu,,Chua bat dau vong 2
-r2_L4_K2.csv,r2,L4,K2,A (Chi),,0,0,Con thieu,,Chua bat dau vong 2
+r2_L1_T.csv,r2,L1,T,A (Chi),B (Quyen) chay offline [phan cong A (Chi)],6,56,Da co (OFFLINE R2 - CAN XAC NHAN),r1_L1_K2.csv + guideline_v1 + LiDAR Data-VF,"R2 luot T offline: xoa R_PTS, can E2/E3, can tam E7 bao thu; xem ban-giao/v5_r2/R2_provenance.json"
+r2_L1_K1.csv,r2,L1,K1,C (Manh),B (Quyen) chay offline [phan cong C (Manh)],6,56,Da co (OFFLINE R2 - CAN XAC NHAN),r2_L1_T.csv + LiDAR QC + audit_log_r2.csv,"R2 luot K1 offline: sua E1 PCA, xoa clutter E6 thưa diem, kem audit_log_r2.csv"
+r2_L1_K2.csv,r2,L1,K2,B (Quyen),Tool V5 run_5lro94xn (B Quyen chay) [phan cong B (Quyen)],6,56,Da co (V5 R2 - CAN XAC NHAN),local/v5_r2_k2/run_5lro94xn (ban-giao/v5_r2/),"R2 luot K2 (v1): V5 tinh chinh hinh hoc tren r2_K1, 0 co moi; can thanh vien + Coach xac nhan"
+r2_L2_T.csv,r2,L2,T,B (Quyen),B (Quyen) chay offline [phan cong B (Quyen)],6,68,Da co (OFFLINE R2 - CAN XAC NHAN),r1_L2_K2.csv + guideline_v1 + LiDAR Data-VF,"R2 luot T offline: xoa R_PTS, can E2/E3, can tam E7 bao thu; xem ban-giao/v5_r2/R2_provenance.json"
+r2_L2_K1.csv,r2,L2,K1,D (Bach),B (Quyen) chay offline [phan cong D (Bach)],6,67,Da co (OFFLINE R2 - CAN XAC NHAN),r2_L2_T.csv + LiDAR QC + audit_log_r2.csv,"R2 luot K1 offline: sua E1 PCA, xoa clutter E6 thưa diem, kem audit_log_r2.csv"
+r2_L2_K2.csv,r2,L2,K2,C (Manh),Tool V5 run_5lro94xn (B Quyen chay) [phan cong C (Manh)],6,67,Da co (V5 R2 - CAN XAC NHAN),local/v5_r2_k2/run_5lro94xn (ban-giao/v5_r2/),"R2 luot K2 (v1): V5 tinh chinh hinh hoc tren r2_K1, 0 co moi; can thanh vien + Coach xac nhan"
+r2_L3_T.csv,r2,L3,T,C (Manh),B (Quyen) chay offline [phan cong C (Manh)],6,65,Da co (OFFLINE R2 - CAN XAC NHAN),r1_L3_K2.csv + guideline_v1 + LiDAR Data-VF,"R2 luot T offline: xoa R_PTS, can E2/E3, can tam E7 bao thu; xem ban-giao/v5_r2/R2_provenance.json"
+r2_L3_K1.csv,r2,L3,K1,A (Chi),B (Quyen) chay offline [phan cong A (Chi)],6,60,Da co (OFFLINE R2 - CAN XAC NHAN),r2_L3_T.csv + LiDAR QC + audit_log_r2.csv,"R2 luot K1 offline: sua E1 PCA, xoa clutter E6 thưa diem, kem audit_log_r2.csv"
+r2_L3_K2.csv,r2,L3,K2,D (Bach),Tool V5 run_5lro94xn (B Quyen chay) [phan cong D (Bach)],6,60,Da co (V5 R2 - CAN XAC NHAN),local/v5_r2_k2/run_5lro94xn (ban-giao/v5_r2/),"R2 luot K2 (v1): V5 tinh chinh hinh hoc tren r2_K1, 0 co moi; can thanh vien + Coach xac nhan"
+r2_L4_T.csv,r2,L4,T,D (Bach),B (Quyen) chay offline [phan cong D (Bach)],6,98,Da co (OFFLINE R2 - CAN XAC NHAN),r1_L4_K2.csv + guideline_v1 + LiDAR Data-VF,"R2 luot T offline: xoa R_PTS, can E2/E3, can tam E7 bao thu; xem ban-giao/v5_r2/R2_provenance.json"
+r2_L4_K1.csv,r2,L4,K1,B (Quyen),B (Quyen) chay offline [phan cong B (Quyen)],6,97,Da co (OFFLINE R2 - CAN XAC NHAN),r2_L4_T.csv + LiDAR QC + audit_log_r2.csv,"R2 luot K1 offline: sua E1 PCA, xoa clutter E6 thưa diem, kem audit_log_r2.csv"
+r2_L4_K2.csv,r2,L4,K2,A (Chi),Tool V5 run_5lro94xn (B Quyen chay) [phan cong A (Chi)],6,97,Da co (V5 R2 - CAN XAC NHAN),local/v5_r2_k2/run_5lro94xn (ban-giao/v5_r2/),"R2 luot K2 (v1): V5 tinh chinh hinh hoc tren r2_K1, 0 co moi; can thanh vien + Coach xac nhan"

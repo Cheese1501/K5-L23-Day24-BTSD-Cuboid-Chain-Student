@@ -1,0 +1,86 @@
+{
+  "L1": {
+    "T": {
+      "file": "ket-qua/snapshots/r2_L1_T.csv",
+      "phan_cong": "A",
+      "sha256": "a24b380102ce3407c2dfa9ece3a6aa2ab2b6d6b850ffb035da9efd22bc5a1787",
+      "nguon": "Offline guideline_v1 + LiDAR (B Quyen chay tool)"
+    },
+    "K1": {
+      "file": "ket-qua/snapshots/r2_L1_K1.csv",
+      "phan_cong": "C",
+      "sha256": "f33c7acced515c46833af4bf50c1626820f62036bac208ce3b910b8514da6da5",
+      "nguon": "Offline LiDAR QC + audit_log_r2.csv (B Quyen chay tool)"
+    },
+    "K2": {
+      "file": "ket-qua/snapshots/r2_L1_K2.csv",
+      "phan_cong": "B",
+      "sha256": "36cbbadf19dddd4c11f7399a72f1352c8a3f304b465826b71e135242fb22223c",
+      "modified_boxes_vs_K1": 16,
+      "nguon": "Auto Correction V5 run_5lro94xn (B Quyen chay tool) - CAN XAC NHAN"
+    }
+  },
+  "L2": {
+    "T": {
+      "file": "ket-qua/snapshots/r2_L2_T.csv",
+      "phan_cong": "B",
+      "sha256": "82abe8ce3e4050564481b39f0df3b44b0164c0979d8166661cede68f8ea7fee3",
+      "nguon": "Offline guideline_v1 + LiDAR (B Quyen chay tool)"
+    },
+    "K1": {
+      "file": "ket-qua/snapshots/r2_L2_K1.csv",
+      "phan_cong": "D",
+      "sha256": "8ec520d34be11c87361e55557d09e99e68893cf4483ccec5dc5628502920b1b7",
+      "nguon": "Offline LiDAR QC + audit_log_r2.csv (B Quyen chay tool)"
+    },
+    "K2": {
+      "file": "ket-qua/snapshots/r2_L2_K2.csv",
+      "phan_cong": "C",
+      "sha256": "a4be9bf33da562c384f10e7ee5bb9ba8822d97a58ad90fa6a1f7e405bdd1f06c",
+      "modified_boxes_vs_K1": 29,
+      "nguon": "Auto Correction V5 run_5lro94xn (B Quyen chay tool) - CAN XAC NHAN"
+    }
+  },
+  "L3": {
+    "T": {
+      "file": "ket-qua/snapshots/r2_L3_T.csv",
+      "phan_cong": "C",
+      "sha256": "fe1170648f368b2c09611d73990f7416c1dcc704813a1685ba480ba990dedc2c",
+      "nguon": "Offline guideline_v1 + LiDAR (B Quyen chay tool)"
+    },
+    "K1": {
+      "file": "ket-qua/snapshots/r2_L3_K1.csv",
+      "phan_cong": "A",
+      "sha256": "c7c3c67f270d8a084e0c7a0a1cd60e9b69da12d08ce863a0b161cf05a2e51986",
+      "nguon": "Offline LiDAR QC + audit_log_r2.csv (B Quyen chay tool)"
+    },
+    "K2": {
+      "file": "ket-qua/snapshots/r2_L3_K2.csv",
+      "phan_cong": "D",
+      "sha256": "b6202389fd05560aae28fd295db2abef202da62d84d6a50c8a433db79dd35aa0",
+      "modified_boxes_vs_K1": 21,
+      "nguon": "Auto Correction V5 run_5lro94xn (B Quyen chay tool) - CAN XAC NHAN"
+    }
+  },
+  "L4": {
+    "T": {
+      "file": "ket-qua/snapshots/r2_L4_T.csv",
+      "phan_cong": "D",
+      "sha256": "ed372a6cc275890dd863061a0c2c9e336733c26bff1e8130af8f2df4f11c07d7",
+      "nguon": "Offline guideline_v1 + LiDAR (B Quyen chay tool)"
+    },
+    "K1": {
+      "file": "ket-qua/snapshots/r2_L4_K1.csv",
+      "phan_cong": "B",
+      "sha256": "709bcbe4a4d6fcdfcbc493f1a0d8d66b2544f59a7670065c75b2ec37108ab1c0",
+      "nguon": "Offline LiDAR QC + audit_log_r2.csv (B Quyen chay tool)"
+    },
+    "K2": {
+      "file": "ket-qua/snapshots/r2_L4_K2.csv",
+      "phan_cong": "A",
+      "sha256": "308a5cfd1eb448e5ae8d31269ad090f5545068395c517ee793832e38a08d6fe9",
+      "modified_boxes_vs_K1": 38,
+      "nguon": "Auto Correction V5 run_5lro94xn (B Quyen chay tool) - CAN XAC NHAN"
+    }
+  }
+}

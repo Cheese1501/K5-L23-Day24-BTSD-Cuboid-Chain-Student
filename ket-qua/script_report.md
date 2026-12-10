@@ -91,3 +91,10 @@ Cùng `checks.py` (SHA-256 không đổi), cùng `local/Data-VF`, đầu vào `r
 - **Chạy `scripts/script_eval.py` chính thức đủ 8 snapshot `T/K1` (L1–L4) với 16 dòng `audit_log_r1.csv`:**
   - `401` cờ, `16` ca audit đối chiếu được, `5` khớp → **Recall = 31,2%**, **Precision tối thiểu = 1,2%** (`E1: 1/1 = 100%`, `E2: 2/2 = 100%`, `E6: 2/13 = 15,4%`).
 - **`python -m labkit --checkpoint round-1`:** **PASS (16/16 snapshot)**.
+
+## 7. Kết quả Vòng 2 (12/12 snapshot offline + `script_eval.py --round 2`)
+
+- **Cờ `ket-qua/checks.py` Vòng 2 (`v0 = r1_K2` → `v1 = r2_K2`):**
+  - `L1`: `28 → 18` (−35,7%) · `L2`: `38 → 33` (−13,2%) · `L3`: `37 → 25` (−32,4%) · `L4`: `55 → 44` (−20,0%)
+  - **Tổng:** `158 → 120` (**−38 cờ, −24,1%**); `E2: 10→0`, `E3: 1→0`, `E6: 2→0`, `E1: 3→1`, `E7: 142→119`.
+- **`scripts/script_eval.py --round 2` (đủ 8 snapshot `r2_T/K1`, 9 dòng `audit_log_r2.csv`):** `244` cờ, `9` audit đối chiếu được, `3` khớp → **Recall = 33,3%**, `E1 Recall = 100%` (`precision = 50%`), `R_PTS precision = 100%`.

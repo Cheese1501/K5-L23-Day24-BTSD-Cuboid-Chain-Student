@@ -72,3 +72,7 @@ Chi tiết dạng CSV: [kiem_ke_28_snapshot.csv](kiem_ke_28_snapshot.csv).
 - Đã hoàn tất chuỗi L4 mới offline (`r0 114 → T 104 → K1 98 → K2 98 V5 run_d9xl_qfu`), lưu bản cũ 88 box tại `local/D_Bach/round_1/L4_legacy_88_cuboids/`.
 - Đã cập nhật `ket-qua/audit_log_r1.csv` (16 dòng), `L4_reexec_provenance.json`, `K2_provenance.json`, `kiem_ke_28_snapshot.csv`.
 - `python -m labkit --checkpoint round-1`: **PASS (16/16)**. L1, L2, L3 giữ nguyên hoàn toàn.
+
+## Cập nhật 28/28 snapshot · Hoàn tất Vòng 2 (offline + V5, chờ xác nhận)
+- Đã xuất đủ 12 snapshot Vòng 2 (`r2_L1..L4_T/K1/K2.csv`), `ket-qua/audit_log_r2.csv` (9 dòng), `ket-qua/member_report_v1.md`, `ket-qua/ban-giao/slide4_round2_v1.md` và `ket-qua/ban-giao/v5_r2/R2_provenance.json`.
+- Đã giữ nguyên 16/16 snapshot Vòng 1 và `ket-qua/checks.py`. Kiểm kê đủ 28/28 snapshot tại `ket-qua/ban-giao/kiem_ke_28_snapshot.csv`.

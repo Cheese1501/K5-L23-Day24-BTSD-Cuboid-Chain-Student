@@ -1,0 +1,10 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f49,2013985727,Car,A,B,2,E1,chinh,co,T,"[R2 K1 OFFLINE - B chay thay C] Chinh yaw PCA: 276.2->230.5deg (delta=45.7deg, n_obj=41)",
+2,L1,s01f52,2013985751,Car,A,B,2,E1,chinh,co,T,"[R2 K1 OFFLINE - B chay thay C] Chinh yaw PCA: 275.6->238.1deg (delta=37.5deg, n_obj=28)",
+2,L2,s02f09,2013914930,Car,B,B,2,E6,chinh,co,T,"[R2 K1 OFFLINE - B chay thay D] Xoa hop ma: rule_clutter sparse (n_pts=19<25, dist=32.0m)",
+2,L3,s03f10,2014242636,Pedestrian,C,B,2,E6,chinh,co,T,"[R2 K1 OFFLINE - B chay thay A] Xoa hop ma: rule_clutter sparse (n_pts=22<25, dist=33.9m)",
+2,L3,s03f11,2014228264,Pedestrian,C,B,2,E6,chinh,co,T,"[R2 K1 OFFLINE - B chay thay A] Xoa hop ma: rule_clutter sparse (n_pts=24<25, dist=31.3m)",
+2,L3,s03f16,2014228276,Pedestrian,C,B,2,E6,chinh,co,T,"[R2 K1 OFFLINE - B chay thay A] Xoa hop ma: rule_clutter sparse (n_pts=21<25, dist=31.5m)",
+2,L3,s03f51,2014228310,Car,C,B,2,E6,chinh,co,T,[R2 K1 OFFLINE - B chay thay A] Xoa hop ma: R_PTS (<5 pts),
+2,L3,s03f51,2014228311,Car,C,B,2,E6,chinh,co,T,"[R2 K1 OFFLINE - B chay thay A] Xoa hop ma: rule_clutter sparse (n_pts=10<25, dist=35.9m)",
+2,L4,s04f48,p10,Car,D,B,2,E6,chinh,co,T,"[R2 K1 OFFLINE - B chay thay B] Xoa hop ma: rule_clutter sparse (n_pts=16<25, dist=48.2m)",
