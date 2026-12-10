@@ -24,6 +24,9 @@
     }
   },
   "coach_scope_confirmed": false,
+  "qc5_authority_delegated_to_team": true,
+  "team_scope_confirmed": true,
+  "decision": "RELEASE",
   "hashes": {
     "schedule.csv": "4d64238699f7d2594c0a403e2742d64e183db8c58027d1863a4d1e32ba68d1a7",
     "schedule_r2.csv": "90372535370a93819c471dc00377bf1f2a5b1d58f22d45d9f0b2081ce06ed6ed",

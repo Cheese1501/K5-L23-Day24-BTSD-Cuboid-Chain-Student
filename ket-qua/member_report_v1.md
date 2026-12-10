@@ -29,5 +29,7 @@
 
 ## 4. Hậu kiểm & sửa lỗi tự động trên bộ K2 cuối (tách biệt hoàn toàn với `audit_log_r2.csv`)
 
-- **Phân công giữ nguyên:** A (Chi) · B (Quyền) · C – Audit Lead (Hồ Đăng Mạnh) · D – QA Lead (Phạm Gia Bách). Không sửa đổi `ket-qua/audit_log_r2.csv` và không tự ký thay nghiệm thu độc lập (`0/60`, `0/24`).
+- **Phân công giữ nguyên:** A (Chi) · B (Quyền) · C – Audit Lead (Hồ Đăng Mạnh) · D – QA Lead (Phạm Gia Bách). Không sửa đổi `ket-qua/audit_log_r2.csv` và không tự ký thay thành viên; kết quả nghiệm thu thực tế do nhóm xác nhận sau đó đạt **60/60 PASS, 24/24 frame** → **RELEASE** (theo ủy quyền QC5 của Coach cho nhóm, chi tiết tại `ket-qua/decision.md` và `ket-qua/qc5_member_confirmation.json`).
 - **Tác động trên 4 snapshot K2 cuối (`r2_L1..L4_K2.csv`):** Thực hiện 127 thao tác (`90 EDIT`, `27 ADD_E5`, `10 DELETE E6`), nâng số cuboid hợp lệ ≤ 50 m từ `279 → 296`, giảm cờ `checks.py` từ `120 → 105` (**0 cờ E1/E2/E3/E6**), giảm E5 FAIL đề xuất từ `3 → 0` và box FAIL từ `4 → 1` (`QC007` false-positive). Nguồn & SHA-256 trước/sau khóa tại [provenance.json](provenance.json) và [repair_log.csv](repair_log.csv).
+
+- **Đồng bộ chốt v1 cuối:** 28/28 snapshot · **297 cuboid** (`296 ≤ 50 m`) · Cờ `checks.py`: **`158 → 120 → 105`** (`L1: 15, L2: 28, L3: 19, L4: 43`, `0` cờ `E1/E2/E3/E6`) · QC5: **60/60 PASS**, **24/24 frame**, quyết định **RELEASE** · Gold: **N/A**.

@@ -47,8 +47,8 @@
 
 ## CAP NHAT NGHIEM THU CUOI
 
-- Member-reported QC5: 60/60 PASS.
-- Frame scan: 24/24, no confirmed E5.
-- Pending: 0; major rate: 0%.
-- Decision: HOLD - Coach scope not confirmed.
-- Previous 0/60 and 0/24 figures above describe the earlier automated repair stage.
+- Member-reported QC5: **60/60 PASS** (`L1: 13/13`, `L2: 16/16`, `L3: 14/14`, `L4: 17/17`).
+- Frame scan: **24/24**, `0` E5 xác nhận.
+- Pending: `0`; major rate: `0%` (`≤ 5%`); trap boxes: `12` (`≥ 6`); Truck/Bus: `6/14`; dải 30–50 m: `16/95`.
+- Decision: **RELEASE** — Coach giao quyền quyết định nghiệm thu QC5 cho nhóm BTSD; toàn bộ tiêu chí `docs/qc5.html` và SHA-256 đều đạt (chi tiết tại `ket-qua/decision.md`).
+- Previous `0/60` and `0/24` figures in table section 1 above describe the earlier automated repair stage before member QC5 confirmation.

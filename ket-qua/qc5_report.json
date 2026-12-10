@@ -1,7 +1,8 @@
 {
-  "decision_draft": "Hold",
-  "reason": "Scope/version not confirmed",
-  "scope_confirmed": false,
+  "decision_draft": "Release",
+  "reason": "Đủ mẫu và độ phủ (60/60 PASS, 24/24 frame), không có lỗi nặng hoặc ca chờ, tỷ lệ lỗi chính trong mẫu 0% ≤ 5%. Nhóm quyết định RELEASE theo ủy quyền nghiệm thu QC5 của Coach.",
+  "scope_confirmed": true,
+  "scope_authority": "Coach delegated QC5 acceptance decision authority to team BTSD (N38); guideline_v0.md active (cr_form.csv proposals remain cho_duyet)",
   "boxes_reviewed": 60,
   "severity": {},
   "major_rate": 0.0,

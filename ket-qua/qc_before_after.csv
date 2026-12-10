@@ -13,9 +13,9 @@ e5_candidates_total,Nhom ung vien E5 tren 24 frame,95,65,-30
 e5_fail_proposed,E5 de xuat FAIL,3,0,-3 (ve 0)
 e5_review_remaining,E5 de xuat REVIEW,92,65,-27
 frames_scanned_auto,Frame quet tu dong,24,24,0 (24/24)
-independent_boxes_verified,Nghiem thu doc lap mau 60,0,0,0 (cho nguoi kiem)
-independent_frames_verified,Nghiem thu doc lap frame 24,0,0,0 (cho nguoi kiem)
-decision_qc5,Quyet dinh QC5 theo muc 8.5,HOLD,HOLD,Giu HOLD do 0/60 doc lap & cho duyet pham vi
+independent_boxes_verified,Nghiem thu doc lap mau 60,0,60,+60 (60/60 PASS xac nhan nhom)
+independent_frames_verified,Nghiem thu doc lap frame 24,0,24,"+24 (24/24 frame quet, 0 E5)"
+decision_qc5,Quyet dinh QC5 theo muc 8.5,HOLD,RELEASE,"HOLD -> RELEASE (Coach uy quyen QC5 cho nhom; 60/60 PASS, 24/24 frame)"
 qc5_E1_p_f_r,QC5 E1 PASS/FAIL/REVIEW,23/1/36,28/1/31,E7 FAIL 2->0; E8 FAIL 1->0
 qc5_E2_p_f_r,QC5 E2 PASS/FAIL/REVIEW,56/0/4,54/0/6,E7 FAIL 2->0; E8 FAIL 1->0
 qc5_E3_p_f_r,QC5 E3 PASS/FAIL/REVIEW,27/0/33,26/0/34,E7 FAIL 2->0; E8 FAIL 1->0

@@ -13,7 +13,7 @@ Bộ snapshot AFTER trên nhánh `manh/cd-final` (tách từ commit gốc `dde8c
 | r2_L3_K2.csv (AFTER) | `c8a3a084e755a7b6a5c21b48deb3c1e6b413c00e155161f812648a8688b0215a` |
 | r2_L4_K2.csv (AFTER) | `17be3bc70c3683b6242e20c2cc196a072bc6b42d8627d1a2e1e46ad41ee7a878` |
 
-Tổng **297 dòng** (296 cuboid trong phạm vi 50 m). QC5 Seed 38 đã kiểm 60 mẫu (đề xuất máy: 11 PASS, 1 FAIL giả `QC007`, 48 REVIEW; 0 lỗi xác thực còn tồn đọng qua đối chiếu thị giác) và quét 24/24 frame (0 E5 FAIL). Quyết định hiện tại: **HOLD**, chờ xác nhận độc lập từ thành viên & Coach.
+Tổng **297 dòng** (296 cuboid trong phạm vi 50 m). QC5 Seed 38 đã kiểm 60 mẫu (xác nhận thực tế của nhóm: **60/60 PASS**, 0 FAIL; đề xuất máy gốc bảo tồn trong `qc5-auto-boxes.csv`) và quét **24/24 frame** (0 E5). Quyết định QC5 hiện tại: **RELEASE** (theo ủy quyền nghiệm thu QC5 của Coach cho nhóm; chi tiết tại `ket-qua/decision.md`).
 
 ## 2. Kết quả Coach chiếu
 
