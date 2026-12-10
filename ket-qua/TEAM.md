@@ -1,6 +1,7 @@
 # TEAM · Day 24 · Cuboid Chain
 
 - **Nhóm / Mã nhóm:** BTSD (Nhóm N38)
+- **Lớp:** L2A
 - **SEED:** `38` · **Phạm vi:** 24 frame (`sequence_01..04`), `≤ 50 m`
 - **Thẩm quyền nghiệm thu QC5:** Coach giao quyền quyết định nghiệm thu QC5 cho nhóm (`RELEASE` tại `ket-qua/decision.md`); các đề xuất CR trong `cr_form.csv` vẫn giữ `cho_duyet` (không giả mạo phê duyệt của Coach).
 
