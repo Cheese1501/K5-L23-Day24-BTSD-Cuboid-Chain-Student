@@ -22,7 +22,7 @@ Tính bằng: `local/worklist_A.py` (luật starter + `local/rules_A.py`). Kết
 - **Đáy (R-N38-04):** 194 hộp ước lượng được mặt đường; 55 hộp lơ lửng > 0,3 m, 28 hộp chìm > 0,3 m. Đây là lỗi dự kiến nhiều nhất ở lượt T. Giữ ngưỡng 0,3 m như mã E2 của lab.
 - **Kích thước (R-N38-06):** 6/208 ngoài Bảng 4.3 ± 15%. Giữ ngưỡng.
 - **Thưa điểm (R-N38-02):** 4/208 hộp < 5 điểm (ứng viên E6), 36/208 hộp < 30 điểm. Giữ ngưỡng 5 điểm.
-- **Hướng (R-N38-03):** 8/208 hộp lệch trục cụm điểm > 30° (`rule_heading`, chỉ xét hộp ≥ 30 điểm). Luật không phân biệt ngược đầu 180°, vẫn phải kiểm camera.
+- **Hướng (R-N38-03):** 8/208 hộp lệch trục cụm điểm > 30° (`rule_heading`, chỉ xét hộp ≥ 30 điểm). Luật không phân biệt ngược đầu 180°, vẫn phải kiểm camera. Về sau `checks.py` của B có `rule_yaw_axis` cùng ý nên A bỏ luật này; `ket-qua/rules_A.py` giờ là `rule_ego` và `rule_clutter`.
 - **Hộp trùng (E6):** 0/208 cặp BEV-IoU > 0,3.
 - **Cyclist (R-N38-07):** 86/208 hộp (41%) là Cyclist, nên v0 ghi rõ xe máy có người lái là Cyclist và xe đỗ không người thì không gán.
 

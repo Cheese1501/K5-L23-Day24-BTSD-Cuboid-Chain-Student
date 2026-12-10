@@ -26,9 +26,9 @@ Chưa công bố (phút 145). Khi có đơn, ghi đơn và quy tắc thay đổi
 
 | Rule ID | Mã đề xuất | Nếu được duyệt (câu chữ thay vào v1) | Bằng chứng (từ `cr_form.csv`) | Trạng thái | Người duyệt |
 |---|---|---|---|---|---|
-| R-N38-02 | ĐX-01 | Thêm: "Cụm điểm trên bụi cây, hàng rào, thân cây, cột mà camera không thấy vật thì xóa hộp dù ≥ 5 điểm; chỉ gán khi camera thấy vật thuộc 5 lớp." | 87/208 hộp L1 là hộp ma trên thực vật, 85/87 có ≥ 5 điểm | cho_duyet → giữ v0 | |
+| R-N38-02 | ĐX-01 | Thêm: "Cụm điểm trên bụi cây, hàng rào, thân cây, cột mà camera không thấy vật thì xóa hộp dù ≥ 5 điểm; chỉ gán khi camera thấy vật thuộc 5 lớp." | 87/208 hộp L1 là hộp ma trên thực vật, 85/87 có ≥ 5 điểm; luật E6 của B bắt 2/114 hộp cần xóa, `rule_clutter` bắt 91/114 | cho_duyet → giữ v0 | |
 | R-N38-07 | ĐX-02 | Thêm: "Cyclist chỉ khi camera thấy người ngồi trên yên và xe không nằm trong hàng xe đỗ; người đứng cạnh xe là Pedestrian." | 3/86 hộp Cyclist L1 có người lái thật; 16 hộp xe đỗ | cho_duyet → giữ v0 | |
-| R-N38-08 (mới) | ĐX-03 | Thêm quy tắc: "Hộp chứa gốc tọa độ hoặc có tâm cách gốc < 2,5 m là xe ego, phải xóa." | 6/6 frame L1 có hộp ego | cho_duyet → chưa thêm | |
+| R-N38-08 (mới) | ĐX-03 | Thêm quy tắc: "Hộp chứa gốc tọa độ hoặc có tâm cách gốc < 2,5 m là xe ego, phải xóa." | 26 hộp ego trong 24/24 frame pre-label; `rule_ego` bắt 6/6 ở L1 | cho_duyet → chưa thêm | |
 | R-N38-05 | ĐX-04 | Thêm: "Xe dài thấy trên camera trong 50 m phải có một hộp Bus/Truck bao trọn thân xe; xóa các mảnh Car/Cyclist dính trên thân." | 0 hộp Truck/Bus trong 710 hộp pre-label; xe buýt 27,6 m ở s01f18 bị thiếu | cho_duyet → giữ v0 | |
 
 Chỉ đề xuất `da_duyet` được đưa vào quy tắc. Đề xuất `tu_choi` hoặc còn `cho_duyet` giữ quy tắc v0.
