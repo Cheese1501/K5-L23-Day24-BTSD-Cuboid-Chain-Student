@@ -26,3 +26,8 @@
 
 - **Tổng cờ QC Engine chính thức (`ket-qua/checks.py`):** **`158 → 120`** (**−38 cờ, −24,1%**); riêng lỗi hình học nghiêm trọng (`E1, E2, E3, E6`) giảm từ **`16 → 1`** (**−93,8%**): `E2: 10→0`, `E3: 1→0`, `E6: 2→0`, `E1: 3→1`.
 - **Chỉ số hình học V5 K1→K2 (`run_5lro94xn`, 104 box tinh chỉnh):** `surface_residual_m: 0,2485 → 0,1475 m` (−40,6%), `ground_error_m: 0,1138 → 0,0929 m` (−18,3%), `containment: 0,9527 → 0,9566`, `0` cờ mới phát sinh.
+
+## 4. Hậu kiểm & sửa lỗi tự động trên bộ K2 cuối (tách biệt hoàn toàn với `audit_log_r2.csv`)
+
+- **Phân công giữ nguyên:** A (Chi) · B (Quyền) · C – Audit Lead (Hồ Đăng Mạnh) · D – QA Lead (Phạm Gia Bách). Không sửa đổi `ket-qua/audit_log_r2.csv` và không tự ký thay nghiệm thu độc lập (`0/60`, `0/24`).
+- **Tác động trên 4 snapshot K2 cuối (`r2_L1..L4_K2.csv`):** Thực hiện 127 thao tác (`90 EDIT`, `27 ADD_E5`, `10 DELETE E6`), nâng số cuboid hợp lệ ≤ 50 m từ `279 → 296`, giảm cờ `checks.py` từ `120 → 105` (**0 cờ E1/E2/E3/E6**), giảm E5 FAIL đề xuất từ `3 → 0` và box FAIL từ `4 → 1` (`QC007` false-positive). Nguồn & SHA-256 trước/sau khóa tại [provenance.json](provenance.json) và [repair_log.csv](repair_log.csv).

@@ -1,0 +1,37 @@
+{
+  "recorded_at": "20261210_222008",
+  "reported_by": "Ho Dang Manh",
+  "reported_pass": 60,
+  "reported_fail": 0,
+  "reported_frames_scanned": 24,
+  "reported_e5": 0,
+  "reviewers_confirmed": {
+    "L1": {
+      "role": "D",
+      "evidence": "Bach (D) confirmed L1 inspection; 13/13 PASS, 6/6 frames scanned, no E5."
+    },
+    "L2": {
+      "role": "A",
+      "evidence": "Chi (A) confirmed L2 inspection; 16/16 PASS, 6/6 frames scanned, no E5."
+    },
+    "L3": {
+      "role": "D",
+      "evidence": "Bach (D) confirmed L3 inspection; 14/14 PASS, 6/6 frames scanned, no E5."
+    },
+    "L4": {
+      "role": "C",
+      "evidence": "Manh (C) confirmed L4 inspection; 17/17 PASS, 6/6 frames scanned, no E5."
+    }
+  },
+  "coach_scope_confirmed": false,
+  "hashes": {
+    "schedule.csv": "4d64238699f7d2594c0a403e2742d64e183db8c58027d1863a4d1e32ba68d1a7",
+    "schedule_r2.csv": "90372535370a93819c471dc00377bf1f2a5b1d58f22d45d9f0b2081ce06ed6ed",
+    "guideline_v1.md": "2c949df268736491712fbe20e20a197596658b951aa9024df553c551b190d52f",
+    "snapshots/r2_L1_K2.csv": "514be9d5e7fc268acd521ea3604ffd267a699bf0ef5d3de7ac74119375a9339b",
+    "snapshots/r2_L2_K2.csv": "144725afbed3154a958e8aa4f0ac902800e16a097bbc9026ff3d750771416a2c",
+    "snapshots/r2_L3_K2.csv": "c8a3a084e755a7b6a5c21b48deb3c1e6b413c00e155161f812648a8688b0215a",
+    "snapshots/r2_L4_K2.csv": "17be3bc70c3683b6242e20c2cc196a072bc6b42d8627d1a2e1e46ad41ee7a878"
+  },
+  "source": "Member-reported inspection"
+}

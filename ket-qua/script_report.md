@@ -98,3 +98,17 @@ Cùng `checks.py` (SHA-256 không đổi), cùng `local/Data-VF`, đầu vào `r
   - `L1`: `28 → 18` (−35,7%) · `L2`: `38 → 33` (−13,2%) · `L3`: `37 → 25` (−32,4%) · `L4`: `55 → 44` (−20,0%)
   - **Tổng:** `158 → 120` (**−38 cờ, −24,1%**); `E2: 10→0`, `E3: 1→0`, `E6: 2→0`, `E1: 3→1`, `E7: 142→119`.
 - **`scripts/script_eval.py --round 2` (đủ 8 snapshot `r2_T/K1`, 9 dòng `audit_log_r2.csv`):** `244` cờ, `9` audit đối chiếu được, `3` khớp → **Recall = 33,3%**, `E1 Recall = 100%` (`precision = 50%`), `R_PTS precision = 100%`.
+
+## 8. Kết quả tái kiểm `ket-qua/checks.py` sau bước sửa lỗi cuối cùng trên 4 bản K2
+
+Sau khi áp dụng 127 thao tác sửa lỗi xác thực (`90 EDIT`, `27 ADD_E5`, `10 DELETE` — chi tiết tại `ket-qua/repair_log.csv`), chạy lại `ket-qua/checks.py` trên cả 4 snapshot K2 (`r2_L1..L4_K2.csv`, tổng **297 cuboid**, **296 cuboid ≤ 50 m**):
+
+| Snapshot K2 | Cuboid ≤ 50 m (BEFORE → AFTER) | Tổng cờ (BEFORE → AFTER) | Δ | E1 | E2 | E3 | E6 | E7 | Cờ mới phát sinh |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| `r2_L1_K2.csv` | 56 → 65 | 18 → **15** | -3 (-16.7%) | 0→0 | 0→0 | 0→0 | 0→0 | 18→15 | 0 |
+| `r2_L2_K2.csv` | 66 → 67 | 33 → **28** | -5 (-15.2%) | 0→0 | 0→0 | 0→0 | 0→0 | 33→28 | 0 |
+| `r2_L3_K2.csv` | 60 → 66 | 25 → **19** | -6 (-24.0%) | 1→0 | 0→0 | 0→0 | 0→0 | 24→19 | 0 |
+| `r2_L4_K2.csv` | 97 → 98 | 44 → **43** | -1 (-2.3%) | 0→0 | 0→0 | 0→0 | 0→0 | 44→43 | 0 |
+| **Tổng cộng** | **279 → 296** | **120 → 105** | **−15 (−12,5%)** | **1→0** | **0→0** | **0→0** | **0→0** | **119→105** | **0** |
+
+*Ghi chú: 105 cờ `E7` (`R_CENTER`) còn lại trên `checks.py` là thiên lệch trung vị LiDAR ở mặt gần hướng cảm biến (không có hộp nào bị `E7 FAIL` khi ghép đa góc nhìn camera–LiDAR trên mẫu QC5 Seed 38). Không còn bất kỳ cờ `E1`, `E2`, `E3`, hay `E6` nào trên toàn bộ 296 cuboid trong phạm vi.*

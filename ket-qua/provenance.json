@@ -1,0 +1,66 @@
+{
+  "base_commit": "dde8ca17610afc56881e72c8e611f6e260392136",
+  "branch": "manh/cd-final",
+  "scope": "50 m (24 lab frames across L1-L4)",
+  "guideline_active": "guideline_v0.md (v1 CR proposals all cho_duyet)",
+  "guideline_v0_sha256": "480acf7f91bc1a89701820e4b598595ed095a9c23908bb8da6591c0bc3c38048",
+  "guideline_v1_sha256": "c69e766d4a945eec610711dc3a0623f89ad6587c120b4067d7fa1caa718b7edd",
+  "snapshots": {
+    "ket-qua/snapshots/r2_L1_K2.csv": {
+      "sha256_before": "36cbbadf19dddd4c11f7399a72f1352c8a3f304b465826b71e135242fb22223c",
+      "sha256_after": "514be9d5e7fc268acd521ea3604ffd267a699bf0ef5d3de7ac74119375a9339b",
+      "bytes_after": 4980
+    },
+    "ket-qua/snapshots/r2_L2_K2.csv": {
+      "sha256_before": "a4be9bf33da562c384f10e7ee5bb9ba8822d97a58ad90fa6a1f7e405bdd1f06c",
+      "sha256_after": "144725afbed3154a958e8aa4f0ac902800e16a097bbc9026ff3d750771416a2c",
+      "bytes_after": 5234
+    },
+    "ket-qua/snapshots/r2_L3_K2.csv": {
+      "sha256_before": "b6202389fd05560aae28fd295db2abef202da62d84d6a50c8a433db79dd35aa0",
+      "sha256_after": "c8a3a084e755a7b6a5c21b48deb3c1e6b413c00e155161f812648a8688b0215a",
+      "bytes_after": 5094
+    },
+    "ket-qua/snapshots/r2_L4_K2.csv": {
+      "sha256_before": "308a5cfd1eb448e5ae8d31269ad090f5545068395c517ee793832e38a08d6fe9",
+      "sha256_after": "17be3bc70c3683b6242e20c2cc196a072bc6b42d8627d1a2e1e46ad41ee7a878",
+      "bytes_after": 6828
+    }
+  },
+  "backup_dir": "local/repair_work/backup_before",
+  "repairs": {
+    "actions": {
+      "EDIT": 90,
+      "DELETE": 10,
+      "ADD_E5": 27
+    },
+    "severity_counts": {
+      "nhe": 59,
+      "chinh": 49,
+      "nang": 19
+    },
+    "error_codes_dist": {
+      "E8": 59,
+      "E4": 5,
+      "E7": 12,
+      "E6": 10,
+      "E1+E3+E8": 2,
+      "E5": 27,
+      "E3": 6,
+      "E3+E7": 1,
+      "E4+E8": 2,
+      "E1": 3
+    }
+  },
+  "qc_before_after_sha256": "c3cd3af16004994b05c0ee7f99ce30ae99fdd62db0e649a50b8161ce126a762c",
+  "repair_log_sha256": "cef7bf7370474d38961922d17c3f7dd862108f5f80d0390bfbdd7ce42bd6796e",
+  "qc5_after_plan_hashes": {
+    "schedule.csv": "4d64238699f7d2594c0a403e2742d64e183db8c58027d1863a4d1e32ba68d1a7",
+    "schedule_r2.csv": "90372535370a93819c471dc00377bf1f2a5b1d58f22d45d9f0b2081ce06ed6ed",
+    "guideline_v1.md": "2c949df268736491712fbe20e20a197596658b951aa9024df553c551b190d52f",
+    "snapshots/r2_L1_K2.csv": "514be9d5e7fc268acd521ea3604ffd267a699bf0ef5d3de7ac74119375a9339b",
+    "snapshots/r2_L2_K2.csv": "144725afbed3154a958e8aa4f0ac902800e16a097bbc9026ff3d750771416a2c",
+    "snapshots/r2_L3_K2.csv": "c8a3a084e755a7b6a5c21b48deb3c1e6b413c00e155161f812648a8688b0215a",
+    "snapshots/r2_L4_K2.csv": "17be3bc70c3683b6242e20c2cc196a072bc6b42d8627d1a2e1e46ad41ee7a878"
+  }
+}

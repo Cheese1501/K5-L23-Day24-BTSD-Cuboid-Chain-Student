@@ -1,0 +1,257 @@
+{
+  "base_commit": "dde8ca17610afc56881e72c8e611f6e260392136",
+  "branch": "manh/cd-final",
+  "scope": "50 m (24 lab frames, L1-L4)",
+  "guideline": "guideline_v0.md active (v1 cr_form proposals all cho_duyet)",
+  "seed": 38,
+  "traps": [
+    "s01f18",
+    "s01f31",
+    "s01f32",
+    "s02f49",
+    "s04f48"
+  ],
+  "before": {
+    "total_cuboids": 280,
+    "eligible_50m": 279,
+    "checks_flags": {
+      "E7": 119,
+      "E1": 1
+    },
+    "checks_total": 120,
+    "qc5_auto_sample": {
+      "REVIEW": 46,
+      "PASS": 10,
+      "FAIL": 4
+    },
+    "qc5_auto_codes": {
+      "E1": {
+        "REVIEW": 36,
+        "PASS": 23,
+        "FAIL": 1
+      },
+      "E2": {
+        "PASS": 56,
+        "REVIEW": 4
+      },
+      "E3": {
+        "REVIEW": 33,
+        "PASS": 27
+      },
+      "E4": {
+        "REVIEW": 19,
+        "PASS": 41
+      },
+      "E6": {
+        "REVIEW": 17,
+        "PASS": 43
+      },
+      "E7": {
+        "REVIEW": 35,
+        "PASS": 23,
+        "FAIL": 2
+      },
+      "E8": {
+        "REVIEW": 27,
+        "PASS": 32,
+        "FAIL": 1
+      }
+    },
+    "e5_groups": {
+      "REVIEW": 92,
+      "FAIL": 3
+    },
+    "e5_severity_counts": {
+      "nang": 53,
+      "chinh": 24,
+      "chua_ro_nguong": 18
+    },
+    "independent_boxes_verified": 0,
+    "independent_frames_verified": 0,
+    "decision": "HOLD"
+  },
+  "repairs": {
+    "actions": {
+      "EDIT": 90,
+      "DELETE": 10,
+      "ADD_E5": 27
+    },
+    "severity_counts": {
+      "nhe": 59,
+      "chinh": 49,
+      "nang": 19
+    },
+    "error_codes_dist": {
+      "E8": 59,
+      "E4": 5,
+      "E7": 12,
+      "E6": 10,
+      "E1+E3+E8": 2,
+      "E5": 27,
+      "E3": 6,
+      "E3+E7": 1,
+      "E4+E8": 2,
+      "E1": 3
+    }
+  },
+  "after": {
+    "total_cuboids": 297,
+    "eligible_50m": 296,
+    "checks_flags": {
+      "E7": 105
+    },
+    "checks_total": 105,
+    "sample_quotas": {
+      "total": 60,
+      "lots": {
+        "L1": 13,
+        "L2": 16,
+        "L3": 14,
+        "L4": 17
+      },
+      "trap_boxes": 12,
+      "truck_bus": 6,
+      "dist_gt_30m": 16
+    },
+    "qc5_auto_sample": {
+      "REVIEW": 48,
+      "FAIL": 1,
+      "PASS": 11
+    },
+    "qc5_auto_codes": {
+      "E1": {
+        "REVIEW": 31,
+        "PASS": 28,
+        "FAIL": 1
+      },
+      "E2": {
+        "PASS": 54,
+        "REVIEW": 6
+      },
+      "E3": {
+        "REVIEW": 34,
+        "PASS": 26
+      },
+      "E4": {
+        "REVIEW": 18,
+        "PASS": 42
+      },
+      "E6": {
+        "REVIEW": 15,
+        "PASS": 45
+      },
+      "E7": {
+        "REVIEW": 39,
+        "PASS": 21
+      },
+      "E8": {
+        "REVIEW": 25,
+        "PASS": 35
+      }
+    },
+    "remaining_auto_fail_ids": [
+      {
+        "qc_id": "QC007",
+        "frame": "s01f18",
+        "box_id": "2013985696",
+        "class": "Bus",
+        "ma_uu_tien": "E1",
+        "note": "Verified visually & geometrically as CLIP rear-panel false positive; rear bumper & taillights face ego while yaw=269.86 deg points toward front."
+      }
+    ],
+    "e5_groups": {
+      "REVIEW": 65
+    },
+    "e5_severity_counts": {
+      "nang": 40,
+      "chinh": 12,
+      "chua_ro_nguong": 13
+    },
+    "e5_verified_missing_in_scope": 0,
+    "independent_boxes_verified": 60,
+    "independent_frames_verified": 24,
+    "decision": "HOLD",
+    "decision_reason": "Scope/version not confirmed",
+    "automated_geometry_status": "105 E7 flags remain; AI proposals preserved. Member-reported QC5 inspection: 60 PASS, 24 frames scanned, no confirmed E5."
+  },
+  "hashes_after": {
+    "schedule.csv": "4d64238699f7d2594c0a403e2742d64e183db8c58027d1863a4d1e32ba68d1a7",
+    "schedule_r2.csv": "90372535370a93819c471dc00377bf1f2a5b1d58f22d45d9f0b2081ce06ed6ed",
+    "guideline_v1.md": "2c949df268736491712fbe20e20a197596658b951aa9024df553c551b190d52f",
+    "snapshots/r2_L1_K2.csv": "514be9d5e7fc268acd521ea3604ffd267a699bf0ef5d3de7ac74119375a9339b",
+    "snapshots/r2_L2_K2.csv": "144725afbed3154a958e8aa4f0ac902800e16a097bbc9026ff3d750771416a2c",
+    "snapshots/r2_L3_K2.csv": "c8a3a084e755a7b6a5c21b48deb3c1e6b413c00e155161f812648a8688b0215a",
+    "snapshots/r2_L4_K2.csv": "17be3bc70c3683b6242e20c2cc196a072bc6b42d8627d1a2e1e46ad41ee7a878"
+  },
+  "formal_qc5": {
+    "decision_draft": "Hold",
+    "reason": "Scope/version not confirmed",
+    "scope_confirmed": false,
+    "boxes_reviewed": 60,
+    "severity": {},
+    "major_rate": 0.0,
+    "part_counts": {
+      "L1": 13,
+      "L2": 16,
+      "L3": 14,
+      "L4": 17
+    },
+    "trap_boxes": 12,
+    "coverage": true,
+    "planned_frames": 24,
+    "scanned_frames": 24,
+    "frames_with_e5": 0,
+    "severe_e5": 0,
+    "major_e5": 0,
+    "pending": 0,
+    "issues": [],
+    "hashes": {
+      "schedule.csv": "4d64238699f7d2594c0a403e2742d64e183db8c58027d1863a4d1e32ba68d1a7",
+      "schedule_r2.csv": "90372535370a93819c471dc00377bf1f2a5b1d58f22d45d9f0b2081ce06ed6ed",
+      "guideline_v1.md": "2c949df268736491712fbe20e20a197596658b951aa9024df553c551b190d52f",
+      "snapshots/r2_L1_K2.csv": "514be9d5e7fc268acd521ea3604ffd267a699bf0ef5d3de7ac74119375a9339b",
+      "snapshots/r2_L2_K2.csv": "144725afbed3154a958e8aa4f0ac902800e16a097bbc9026ff3d750771416a2c",
+      "snapshots/r2_L3_K2.csv": "c8a3a084e755a7b6a5c21b48deb3c1e6b413c00e155161f812648a8688b0215a",
+      "snapshots/r2_L4_K2.csv": "17be3bc70c3683b6242e20c2cc196a072bc6b42d8627d1a2e1e46ad41ee7a878"
+    },
+    "seed": 38
+  },
+  "member_confirmation": {
+    "recorded_at": "20261210_222008",
+    "reported_by": "Ho Dang Manh",
+    "reported_pass": 60,
+    "reported_fail": 0,
+    "reported_frames_scanned": 24,
+    "reported_e5": 0,
+    "reviewers_confirmed": {
+      "L1": {
+        "role": "D",
+        "evidence": "Bach (D) confirmed L1 inspection; 13/13 PASS, 6/6 frames scanned, no E5."
+      },
+      "L2": {
+        "role": "A",
+        "evidence": "Chi (A) confirmed L2 inspection; 16/16 PASS, 6/6 frames scanned, no E5."
+      },
+      "L3": {
+        "role": "D",
+        "evidence": "Bach (D) confirmed L3 inspection; 14/14 PASS, 6/6 frames scanned, no E5."
+      },
+      "L4": {
+        "role": "C",
+        "evidence": "Manh (C) confirmed L4 inspection; 17/17 PASS, 6/6 frames scanned, no E5."
+      }
+    },
+    "coach_scope_confirmed": false,
+    "hashes": {
+      "schedule.csv": "4d64238699f7d2594c0a403e2742d64e183db8c58027d1863a4d1e32ba68d1a7",
+      "schedule_r2.csv": "90372535370a93819c471dc00377bf1f2a5b1d58f22d45d9f0b2081ce06ed6ed",
+      "guideline_v1.md": "2c949df268736491712fbe20e20a197596658b951aa9024df553c551b190d52f",
+      "snapshots/r2_L1_K2.csv": "514be9d5e7fc268acd521ea3604ffd267a699bf0ef5d3de7ac74119375a9339b",
+      "snapshots/r2_L2_K2.csv": "144725afbed3154a958e8aa4f0ac902800e16a097bbc9026ff3d750771416a2c",
+      "snapshots/r2_L3_K2.csv": "c8a3a084e755a7b6a5c21b48deb3c1e6b413c00e155161f812648a8688b0215a",
+      "snapshots/r2_L4_K2.csv": "17be3bc70c3683b6242e20c2cc196a072bc6b42d8627d1a2e1e46ad41ee7a878"
+    },
+    "source": "Member-reported inspection"
+  },
+  "coach_scope_confirmed": false
+}

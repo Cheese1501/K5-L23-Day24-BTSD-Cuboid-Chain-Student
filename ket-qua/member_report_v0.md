@@ -50,3 +50,7 @@ và cập nhật lại bảng lỗi tác giả (`loi_tac_gia`) cùng lỗi còn 
   - `loi_tac_gia`: `A (Chi)` = `7 E6` (L1); `D (Bách)` = `1 E1, 2 E2, 6 E6` (L4 tái thực hiện offline).
   - `loi_con_ton_sau_k1`: `[]` (các thay đổi K2 từ tool V5 vẫn giữ riêng ở `ket-qua/ban-giao/v5_k2/audit_K2_tool_v5_cho_xac_nhan.csv` chờ xác nhận).
 - `labkit --checkpoint round-1`: **PASS (16/16 snapshot)**.
+
+## 6. Tách biệt nhật ký sửa lỗi hậu QC5
+
+- Số liệu lịch sử Vòng 1 ở trên và `ket-qua/audit_log_r1.csv` được giữ nguyên vẹn. Mọi chỉnh sửa hình học/bổ sung E5 thực hiện ở giai đoạn hoàn thiện QC5 được ghi tách biệt trong `ket-qua/repair_log.csv` (hỗ trợ vai trò C – Mạnh & D – Bách), không gộp thành lỗi cá nhân hay giả mạo kiểm duyệt thủ công.
