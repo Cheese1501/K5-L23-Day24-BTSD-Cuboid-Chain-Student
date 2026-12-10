@@ -26,7 +26,7 @@
 | Lô | Tác giả `T` | Người kiểm QC5 | PASS | Frame quét | Ghi chú độc lập |
 |---|---|---|---:|---:|---|
 | L1 | A (Chi) | D (Phạm Gia Bách) | 13/13 | 6/6 | Khác tác giả T, khác K1/K2 |
-| L2 | B (Hoàng Văn Quyền) | A (Chi) | 16/16 | 6/6 | Khác tác giả T, khác K1/K2 |
+| L2 | B (Hoàng Quảng Quyền) | A (Chi) | 16/16 | 6/6 | Khác tác giả T, khác K1/K2 |
 | L3 | C (Hồ Đăng Mạnh) | D (Phạm Gia Bách) | 14/14 | 6/6 | Khác tác giả T (D là QA Lead; từng phụ trách K2 R2 của L3) |
 | L4 | D (Phạm Gia Bách) | C (Hồ Đăng Mạnh) | 17/17 | 6/6 | Khác tác giả T, khác K1/K2 |
 
